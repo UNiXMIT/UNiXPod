@@ -27,3 +27,7 @@ Commands should work with Docker too, just replace 'podman' with 'docker' in the
 - [SOCKS5 Proxy](socksProxy.md)
 - [Sybase](sybase.md)
 - [Tailscale](tailscale.md)
+
+## Scripts
+- [Status](scripts/status.sh)
+- [Run](scripts/run.sh)
