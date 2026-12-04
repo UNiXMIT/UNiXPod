@@ -1,5 +1,10 @@
+#!/bin/bash
+
 # Enable Podman Socket - /run/podman/podman.sock
 ## systemctl enable --now podman.socket
+
+# Cron
+## 0 * * * * /home/support/status.sh health
 
 checkContainerRuntime() {
     containerRuntime=$(which docker 2>/dev/null) ||
