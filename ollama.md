@@ -2,7 +2,15 @@
 ### Pull and Run container
 ```
 podman pull ollama/ollama
-podman run -d -v /home/support/ollama:/root/.ollama -p 11434:11434 --name ollama ollama/ollama
+podman run -d --name ollama \
+-v /home/support/ollama:/root/.ollama \
+-p 11434:11434 \
+--health-cmd="ollama list" \
+--health-interval=30s \
+--health-timeout=10s \
+--health-retries=3 \
+--health-start-period=30s \
+--replace ollama/ollama
 ```
 
 ### Run model
