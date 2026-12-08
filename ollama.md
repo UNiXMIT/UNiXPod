@@ -24,6 +24,16 @@ podman exec -it ollama ollama run llama3
 ```
 More Ollama Models - https://ollama.com/library  
 
+### List Models
+```
+podman exec ollama ollama list
+```
+
+### Remove Model
+```
+podman exec ollama ollama rm llama3:latest
+```
+
 ### Remove your container
 ```
 podman stop ollama

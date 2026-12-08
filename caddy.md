@@ -10,6 +10,18 @@ podman run -d -v /home/support/caddy/conf:/etc/caddy \
               --name caddy caddy
 ```
 
+### Caddyfile Example (/home/support/caddy/conf/Caddyfile)
+```
+example.com {
+    reverse_proxy localhost:12345 {
+        flush_interval -1
+        transport http {
+            read_timeout 5m
+        }
+    }
+}
+```
+
 ### Attach to container
 ```
 podman exec -it caddy bash
