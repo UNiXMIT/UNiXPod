@@ -1,3 +1,6 @@
+# run.sh
+
+```bash
 #!/bin/bash
 
 containerName=XXXXXX
@@ -62,3 +65,4 @@ fi
 # buildContainer
 # startNetwork
 startContainer
+```

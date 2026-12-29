@@ -1,3 +1,6 @@
+# status.sh
+
+```bash
 #!/bin/bash
 
 # Enable Podman Socket - /run/podman/podman.sock

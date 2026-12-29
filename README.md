@@ -29,5 +29,5 @@ Commands should work with Docker too, just replace 'podman' with 'docker' in the
 - [Tailscale](tailscale.md)
 
 ## Scripts
-- [Status](scripts/status.sh)
-- [Run](scripts/run.sh)
+- [Status](scripts/status.md)
+- [Run](scripts/run.md)
