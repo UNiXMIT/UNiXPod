@@ -7,8 +7,8 @@ After=XXXXXX.service
 ContainerName=XXXXXX
 # Full registry name or .build file
 Image=docker.io/XXX/XXX:latest
-Exec=
-Volume=/home/support/XXXXXX:/XXXXXX
+# Exec=
+# Volume=/home/support/XXXXXX:/XXXXXX
 PublishPort=3000:3000
 # Environment=PUID=XXXX 
 # Environment=PGID=XXX
