@@ -5,7 +5,7 @@ After=XXXXXX.service
 
 [Container]
 ContainerName=XXXXXX
-# Full registry name or podman.build file
+# Full registry name or .build file
 Image=docker.io/XXX/XXX:latest
 Exec=
 Volume=/home/support/XXXXXX:/XXXXXX
