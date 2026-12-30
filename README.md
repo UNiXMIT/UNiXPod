@@ -30,9 +30,9 @@ Commands should work with Docker too, just replace 'podman' with 'docker' in the
 
 ## Quadlet
 - [Quadlet](quadlet/quadlet.md)
-- [.container]()
-- [.network]()
-- [.build]()
+- [.container](https://github.com/UNiXMIT/UNiXPod/blob/master/quadlet/quadlet.container)
+- [.network](https://github.com/UNiXMIT/UNiXPod/blob/master/quadlet/quadlet.network)
+- [.build](https://github.com/UNiXMIT/UNiXPod/blob/master/quadlet/quadlet.build)
 
 ## Scripts
 - [Status](scripts/status.md)
