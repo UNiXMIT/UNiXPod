@@ -1,0 +1,5 @@
+[Build]
+ImageTag=localhost/XXXXXX:latest
+# Containerfile or URL
+File=Containerfile
+SetWorkingDirectory=/home/support/XXXXXX
