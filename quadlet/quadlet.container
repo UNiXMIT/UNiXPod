@@ -22,7 +22,6 @@ HealthRetries=5
 HealthStartPeriod=1m
 HealthOnFailure=kill
 Notify=healthy
-# AutoUpdate=registry
 
 [Service]
 Restart=always
