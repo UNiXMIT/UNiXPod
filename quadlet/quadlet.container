@@ -1,7 +1,7 @@
 [Unit]
 Description=Podman Container
-Requires=XXXXXX.service
-After=XXXXXX.service
+# RequiresMountsFor=/mnt/XXXXXX
+# PartOf=XXXXXX.service
 
 [Container]
 ContainerName=XXXXXX
@@ -10,11 +10,19 @@ Image=docker.io/XXX/XXX:latest
 # Exec=
 # Volume=/home/support/XXXXXX:/XXXXXX
 PublishPort=3000:3000
+## id $user
 # Environment=PUID=XXXX 
 # Environment=PGID=XXX
+# User=1000
+# Group=1000
 # DNS=1.1.1.1
 # DNS=1.0.0.1
+# .network file or host
 # Network=XXXXXX.network
+# Network=XXXXXX.container
+# ShmSize=1g
+# AddDevice=/dev/dri
+# AddCapability=NET_ADMIN NET_RAW
 HealthCmd=curl -sf http://127.0.0.1:3000/health || exit 1
 HealthInterval=1m
 HealthTimeout=2s
